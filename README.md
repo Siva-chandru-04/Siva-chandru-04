@@ -31,7 +31,7 @@ My favourite problem is how players control the action. Sometimes it's a thumb o
   </tr>
 </table>
 
-<sub>Pictures are cover artwork, not gameplay. Most of my newer game code is private. Ask me if you'd like to see some.</sub>
+<sub>Pictures are cover artwork, not gameplay. Most of my newer game code is private. Want to see some, or ask about a project? <a href="https://www.linkedin.com/in/siva-chandru0405">Message me on LinkedIn</a>.</sub>
 
 ## Experience
 
@@ -55,4 +55,6 @@ Bachelor's degree in Computer Science, Madurai Kamaraj University, 2020 to 2023.
 
 ## Have a game or an event in mind?
 
-Tell me what you want people to do, and I'll reply with how I'd build it: **[sivachandru754@gmail.com](mailto:sivachandru754@gmail.com)**
+Tell me what you want people to do, and I'll reply with how I'd build it.
+
+**[Message me on LinkedIn](https://www.linkedin.com/in/siva-chandru0405)**
